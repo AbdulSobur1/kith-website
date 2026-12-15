@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /join/
+Disallow: /u/
+Disallow: /s/
+Disallow: /call/
+
+Host: https://kithchat.live
+Sitemap: https://kithchat.live/sitemap.xml
