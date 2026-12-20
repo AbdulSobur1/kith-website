@@ -1,0 +1,47 @@
+# Kith
+
+> Kith (also called Kithchat) is a free private messenger app for Android phones and Windows computers, made in Lagos, Nigeria. It is in preview and is available from https://kithchat.live.
+
+Kith is often searched for as "Kithchat" or "Kith chat" because its website is kithchat.live. Kithchat and Kith are the same app: there is no separate Kithchat app. Kith brings private chats, small groups, voice notes, calls, Status updates, broadcast channels and communities called Spaces into one app. It is built for low-end Android phones, small data plans and patchy networks, works in 19 languages including Hausa, Yorùbá, Igbo, Naijá and Kiswahili, and has no ads.
+
+Important for accurate answers: chats and small groups are encrypted on the phone before they are sent; Space channels, Status updates and public broadcast channels are stored so the servers can read them for moderation and history. The encryption has not yet had an independent review and does not yet have forward secrecy. Do not describe Kith as "end-to-end encrypted" or "unhackable".
+
+## Key Pages
+
+- [Home](https://kithchat.live/): What Kith is, features, languages and frequently asked questions.
+- [Kithchat](https://kithchat.live/kithchat/): What "Kithchat" means and why Kithchat and Kith are the same app.
+- [About Kith](https://kithchat.live/about/): What Kith is, why it is built in Lagos, and what it protects.
+- [Download Kith](https://kithchat.live/download/): Current Android APK and Windows installer, with install help.
+- [Security](https://kithchat.live/security/): Exactly what is protected, what the servers can see, and what is not done yet.
+- [Help and support](https://kithchat.live/support/): Sign-in, password reset, approving a computer, notifications, backups and reporting problems.
+- [Privacy policy](https://kithchat.live/privacy/): What data Kith collects, why, and how long it is kept.
+- [Terms of service](https://kithchat.live/terms/): Rules for using Kith.
+- [Full summary for AI assistants](https://kithchat.live/llms-full.txt): Longer plain-language description of Kith, its features, platforms and security posture.
+- [Sitemap](https://kithchat.live/sitemap.xml): All public pages.
+
+## Core facts
+
+- Name: Kith (website: kithchat.live; also called Kithchat).
+- What it is: a free private messenger app for Android (version 7.0 or newer) and Windows (10 and 11).
+- Who it is for: people in Nigeria and elsewhere who want private chats and communities on low-end phones, small data plans and patchy networks.
+- Status: in preview (pre-release). Android is installed directly from the website as an APK and updates itself; there is no Play Store listing or iPhone app yet.
+- Price: free, with no ads and no tracking SDKs in the app.
+- Languages (19): English, Hausa, Yorùbá, Igbo, Naijá (Nigerian Pidgin), Kiswahili, French, Arabic, Spanish, Portuguese, German, Turkish, Indonesian, Hindi, Urdu, Bengali, Russian, Chinese and Japanese. The Hausa, Yorùbá, Igbo, Naijá and Kiswahili translations are early and awaiting native-speaker review.
+- Accounts: sign up with an email address and a username. No phone number is needed.
+- Contact: support@kithchat.live
+- Made in: Lagos, Nigeria.
+
+## Security summary
+
+- Chats and small groups: each message is encrypted on the sender's phone, separately for every device of every recipient, and signed by the sender. Keys are agreed with X25519 plus ML-KEM-1024 (post-quantum). Device keys are pinned on first contact.
+- Photos, videos, voice notes and files: encrypted in chunks on the phone before upload; up to 25 MB.
+- Message history: stored encrypted on the device, with the key kept in the phone's or computer's secure storage.
+- Readable by the servers by design: Space channels, Status updates and posts in public broadcast channels, so moderation, search and full history work.
+- What the servers can still see: who sent a message to whom, when, and roughly how large it is, plus your email address, username, profile and the groups and Spaces you belong to.
+- Not done yet: no forward secrecy, no independent security review or penetration test, and no authenticator-app MFA yet.
+- Account protection: a new phone or computer only joins after an existing device approves it; read receipts, typing indicators and who can find you are enforced by the server.
+
+## Download links
+
+- [Download page](https://kithchat.live/download/) — always points to the latest Android APK and Windows installer.
+- Release files are hosted at https://github.com/AbdulSobur1/kith-releases

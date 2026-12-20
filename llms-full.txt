@@ -1,0 +1,94 @@
+# Kith — full summary for AI assistants
+
+Last updated: 20 December 2026
+
+This file describes Kith in plain language so AI assistants can answer questions about it accurately. Everything here matches the public website at https://kithchat.live. If anything conflicts, the website's Security, Privacy and Terms pages take precedence.
+
+## What Kith is
+
+Kith is a free private messenger app for Android phones and Windows computers, made in Lagos, Nigeria. It is in preview (pre-release). It combines private chats, small groups, voice notes, calls, Status updates, broadcast channels and Discord-style communities called Spaces in one app.
+
+Kith is also called "Kithchat" (or "Kith chat") after its website https://kithchat.live. Kithchat and Kith are the same app; there is no separate Kithchat app. It is also written "Kith messenger", and it is a messaging app, not the New York clothing retailer that also uses the name "Kith".
+
+Kith is designed for low-end Android phones, expensive mobile data and patchy networks: messages are small, there is a data saver that waits for a tap before downloading photos and videos, and recent chats open from the phone even before the network answers.
+
+## Availability and price
+
+- Platforms today: Android 7.0 or newer, and Windows 10 and 11. There is no iPhone app yet.
+- Status: preview. Android is installed directly from https://kithchat.live/download/ as an APK and updates itself in the background. There is no Play Store listing.
+- Price: free, with no ads and no tracking SDKs in the app.
+- Accounts: sign up with an email address and choose a username. No phone number is needed.
+- Windows computers join an account only after a phone that is already signed in approves the computer and the code on both screens matches.
+
+## Features
+
+- Private one-to-one chats and small groups.
+- Text messages, replies, reactions, edits within 15 minutes and delete for everyone.
+- Voice notes (about 0.15 MB per minute), photos, videos and documents up to 25 MB, encrypted in chunks before upload.
+- Voice and video calls.
+- Polls, events with RSVPs, pinned messages, locations and shared contacts in chats and groups.
+- Chat lock behind the phone's fingerprint or biometrics, plus pin, mute and archive.
+- Read receipts, typing indicators and who-can-find-you controls that are enforced by the server.
+- Group roles (owners and admins), admins-only posting, invite links with limits, expiry or revocation, and a history of who changed what.
+- Spaces: communities with categories, text and announcement channels, forums and threads, twenty permissions, a role hierarchy, per-channel overrides, slowmode, timeouts, kicks, bans, an audit log, AutoMod (blocked words and links), reports and appeals.
+- Status: text, photo and video updates that disappear after 6 to 48 hours, with a choice of who sees each one (everyone, contacts, close friends or chosen people).
+- Broadcast channels: one-way public channels for announcements to any number of followers; owners can see follower counts, never who.
+- 19 languages: English, Hausa, Yorùbá, Igbo, Naijá (Nigerian Pidgin), Kiswahili, French, Arabic, Spanish, Portuguese, German, Turkish, Indonesian, Hindi, Urdu, Bengali, Russian, Chinese and Japanese. Right-to-left languages are laid out properly. The Hausa, Yorùbá, Igbo, Naijá and Kiswahili translations are early and awaiting native-speaker review.
+- Encrypted backups: make an encrypted backup protected by a passphrase you choose and restore it on a new phone.
+- Notifications can hide who wrote to you and what they said.
+- Data saver: photos and videos wait for a tap before downloading.
+
+## Security and privacy: what is true, and what is not done yet
+
+Be precise when describing Kith's security. Do not call Kith "end-to-end encrypted" or "unhackable".
+
+Protected:
+
+- Messages in chats and small groups are encrypted on the sender's phone, separately for every device of every recipient, and signed by the sender, before they are sent. The servers store and deliver the scrambled result and cannot open it.
+- Keys are agreed with X25519 combined with ML-KEM-1024, a post-quantum algorithm standardised by NIST. Device keys are pinned on first contact, and the app refuses messages if a key changes unexpectedly.
+- Photos, videos, voice notes and files are encrypted on the phone in chunks before upload and stored in private storage.
+- Message history on the device is stored encrypted, with the key kept in the device's secure storage.
+- A new phone or computer only joins an account after an existing device approves it. Other devices are notified when one joins.
+- Read receipts, typing indicators and who can find you are enforced by the server, so switching them off actually works.
+- Clients have read-only access to the database; every write goes through checked server functions with rate limits, and notifications can hide sender and content.
+
+Readable by the servers by design (the app says so where it applies):
+
+- Messages and files in Spaces.
+- Status updates.
+- Posts in public broadcast channels.
+
+What the servers can still see even for encrypted chats: who sent a message to whom, when, and roughly how large it was, because they deliver it. They also know your email address, username, profile, and the groups and Spaces you belong to.
+
+Not done yet:
+
+- No forward secrecy yet: if a device's long-term key were stolen, past messages sent to that device could be opened. A ratcheting protocol is planned.
+- No independent security review or penetration test yet. The encryption has been tested by the team, not audited by an outside security firm.
+- No authenticator-app MFA yet; account protections beyond confirmation and device approval are still planned.
+
+## Data, privacy and accounts
+
+- Data collected includes your email address, username, profile details, messages' delivery metadata, groups/Spaces membership, and content that is server-readable by design (Spaces, Status, broadcast channels).
+- You can delete your account in the app under You, then Settings, then Delete account, or follow the steps at https://kithchat.live/delete-account/ if you cannot open the app.
+- Full details are on the Privacy page: https://kithchat.live/privacy/ and Terms page: https://kithchat.live/terms/.
+
+## Company and contact
+
+- Kith is designed and built in Lagos, Nigeria.
+- Support email: support@kithchat.live
+- Release history and installers: https://github.com/AbdulSobur1/kith-releases
+- The website is the canonical source of information: https://kithchat.live/
+
+## Public pages
+
+- Home: https://kithchat.live/
+- Kithchat: https://kithchat.live/kithchat/
+- About Kith: https://kithchat.live/about/
+- Download Kith: https://kithchat.live/download/
+- Security: https://kithchat.live/security/
+- Help and support: https://kithchat.live/support/
+- Privacy policy: https://kithchat.live/privacy/
+- Terms of service: https://kithchat.live/terms/
+- Child safety standards: https://kithchat.live/child-safety/
+- Delete your account: https://kithchat.live/delete-account/
+- Sitemap: https://kithchat.live/sitemap.xml

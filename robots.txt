@@ -1,0 +1,37 @@
+User-Agent: *
+Allow: /
+Disallow: /join/
+Disallow: /u/
+Disallow: /s/
+Disallow: /call/
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: Claude-Agent
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Meta-ExternalAgent
+User-Agent: Meta-ExternalFetcher
+User-Agent: Amazonbot
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+User-Agent: cohere-ai
+User-Agent: CCBot
+User-Agent: Bytespider
+User-Agent: GrokBot
+User-Agent: xAI-SearchBot
+User-Agent: GrokAgent
+Allow: /
+Disallow: /join/
+Disallow: /u/
+Disallow: /s/
+Disallow: /call/
+
+Host: https://kithchat.live
+Sitemap: https://kithchat.live/sitemap.xml
